@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+</head>
+<body>
+    <center>
+        <table border="1" cellpadding="10" cellspacing="0" width="400">
+            <tr>
+                <td>
+                    <h1>Feedback Survey Form</h1>
+                    <form>
+                        <label>Name: <input type="text" name="name" required></label><br><br>
+                        <label>Email: <input type="email" name="email" required></label><br><br>
+                        <label>Age: <input type="number" name="age"></label><br><br>
+                        <label>Gender:
+                            <input type="radio" name="gender" value="Male"> Male
+                            <input type="radio" name="gender" value="Female"> Female
+                        </label><br><br>
+                        <label>Phone: <input type="tel" name="phone"></label><br><br>
+                        
+                        <label>Feedback Type:
+                            <select name="type">
+                                <option>Complaint</option>
+                                <option>Suggestion</option>
+                                <option>Praise</option>
+                            </select>
+                        </label><br><br>
+                        <label>Website Rating:
+                            <input type="range" min="1" max="5" name="rating">
+                        </label><br><br>
+                        <label>Upload File: <input type="file" name="file"></label><br><br>
+                        <label>Comments:<br>
+                            <textarea name="comments" rows="4"></textarea>
+                        </label><br><br>
+                        <button type="submit">Submit</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </center>
+</body>
+</html>
